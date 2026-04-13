@@ -1,0 +1,15 @@
+# Dataset
+ham10000/
+skin_disease_graphs.zip
+best_*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints
+/graphs/
